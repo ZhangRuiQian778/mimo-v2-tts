@@ -1,0 +1,9 @@
+{"file": ".trellis/workflow.md", "reason": "Project workflow and conventions"}
+{"file": ".trellis/spec/frontend/index.md", "reason": "Frontend development guide"}
+{"file": ".trellis/spec/frontend/directory-structure.md", "reason": "Initial frontend project structure rules"}
+{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "Initial component conventions"}
+{"file": ".trellis/spec/frontend/hook-guidelines.md", "reason": "Initial hook conventions"}
+{"file": ".trellis/spec/frontend/state-management.md", "reason": "Local state guidance"}
+{"file": ".trellis/spec/frontend/type-safety.md", "reason": "TypeScript baseline"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Frontend quality baseline"}
+{"file": ".trellis/spec/guides/code-reuse-thinking-guide.md", "reason": "Avoid duplicating UI/request helpers"}
