@@ -1,8 +1,0 @@
-{"file": ".agents/skills/finish-work/SKILL.md", "reason": "Finish work checklist"}
-{"file": ".agents/skills/check-frontend/SKILL.md", "reason": "Frontend check spec"}
-{"file": ".trellis/spec/frontend/directory-structure.md", "reason": "Check frontend structure"}
-{"file": ".trellis/spec/frontend/component-guidelines.md", "reason": "Check component organization"}
-{"file": ".trellis/spec/frontend/hook-guidelines.md", "reason": "Check hook usage"}
-{"file": ".trellis/spec/frontend/state-management.md", "reason": "Check state scope"}
-{"file": ".trellis/spec/frontend/type-safety.md", "reason": "Check types"}
-{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "Check quality"}
